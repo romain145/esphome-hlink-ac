@@ -4613,22 +4613,10 @@
 		(uuid "1ffe1ab3-0144-4749-958e-a12cf15269e7")
 	)
 	(junction
-		(at 208.28 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "268a54c7-8fe8-40cb-bd8c-1e8706ab6cea")
-	)
-	(junction
 		(at 217.17 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2b08df16-bda6-4e73-8b41-1877a2679eb6")
-	)
-	(junction
-		(at 215.9 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2cf2ab07-ce2f-47c5-8b8a-6e3d027fe465")
 	)
 	(junction
 		(at 180.34 139.7)
@@ -4691,10 +4679,10 @@
 		(uuid "5447dfe9-09e8-4045-aef9-5b2aca17aec9")
 	)
 	(junction
-		(at 33.02 180.34)
+		(at 212.09 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7611f36e-6795-4b3a-a863-b90eb8eab1c9")
+		(uuid "7816ad01-e4d2-430c-bb82-1bb2581e0b3f")
 	)
 	(junction
 		(at 217.17 147.32)
@@ -4707,12 +4695,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7e39690d-d490-48e0-bcfc-6ea5a218f936")
-	)
-	(junction
-		(at 208.28 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "855d161b-80a6-4422-aa6d-944007be0489")
 	)
 	(junction
 		(at 317.5 144.78)
@@ -4809,12 +4791,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e0191996-bdf7-4cd6-ac7c-5cca283f6b4a")
-	)
-	(junction
-		(at 160.02 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e0b89aa1-df5e-4e00-91c7-5ed525390a94")
 	)
 	(junction
 		(at 217.17 142.24)
@@ -4933,6 +4909,10 @@
 		(uuid "b53acb2d-cb0f-4bf3-ae25-4f7aba39f5b5")
 	)
 	(no_connect
+		(at 33.02 177.8)
+		(uuid "ca0af602-6c3d-4e70-b6bc-37d069e8ca8f")
+	)
+	(no_connect
 		(at 191.77 154.94)
 		(uuid "dc4a5d9a-0265-4d65-be68-3a2a40143cb8")
 	)
@@ -4988,16 +4968,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 48.26) (xy 208.28 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "056e1548-3a8d-40c8-9e45-1e0001e7f635")
-	)
-	(wire
-		(pts
 			(xy 60.96 67.31) (xy 63.5 67.31)
 		)
 		(stroke
@@ -5018,7 +4988,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 55.88) (xy 208.28 58.42)
+			(xy 212.09 55.88) (xy 212.09 58.42)
 		)
 		(stroke
 			(width 0)
@@ -5045,16 +5015,6 @@
 			(type default)
 		)
 		(uuid "0d045dcd-542a-497f-b33b-ae9181fef77f")
-	)
-	(wire
-		(pts
-			(xy 220.98 58.42) (xy 220.98 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d727382-01fd-49ae-846b-1d40d8fb23ed")
 	)
 	(wire
 		(pts
@@ -5118,16 +5078,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 162.56) (xy 170.18 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b390dde-a12f-4ae5-8a94-222fd380cdd3")
-	)
-	(wire
-		(pts
 			(xy 35.56 200.66) (xy 35.56 203.2)
 		)
 		(stroke
@@ -5168,7 +5118,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 48.26) (xy 200.66 48.26)
+			(xy 195.58 48.26) (xy 212.09 48.26)
 		)
 		(stroke
 			(width 0)
@@ -5285,16 +5235,6 @@
 			(type default)
 		)
 		(uuid "3730e6b3-f1d0-4dfa-9861-ad51109e7783")
-	)
-	(wire
-		(pts
-			(xy 208.28 48.26) (xy 215.9 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "385e6e9e-c43e-40f8-b88f-4a31fda837c3")
 	)
 	(wire
 		(pts
@@ -5498,23 +5438,13 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 48.26) (xy 215.9 45.72)
+			(xy 212.09 48.26) (xy 212.09 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5fd24182-3ece-4261-b058-e79a6bf2ad07")
-	)
-	(wire
-		(pts
-			(xy 208.28 58.42) (xy 220.98 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "607f8d4e-f760-41f6-accb-2178188e1820")
 	)
 	(wire
 		(pts
@@ -5648,16 +5578,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 48.26) (xy 220.98 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77905b06-976a-4106-807d-a40a7b1a92f8")
-	)
-	(wire
-		(pts
 			(xy 128.27 48.26) (xy 128.27 40.64)
 		)
 		(stroke
@@ -5735,16 +5655,6 @@
 			(type default)
 		)
 		(uuid "84d2a57c-ad5b-4c8d-a422-bb4ad1baca15")
-	)
-	(wire
-		(pts
-			(xy 170.18 172.72) (xy 170.18 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "885dee43-0700-4c57-a54f-db9c3d0667e3")
 	)
 	(wire
 		(pts
@@ -5865,16 +5775,6 @@
 			(type default)
 		)
 		(uuid "993b87e0-0aff-41e0-9d32-0a9ad1277250")
-	)
-	(wire
-		(pts
-			(xy 33.02 177.8) (xy 33.02 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e9ba45d-c30b-4c5c-92a3-6f27eb295c08")
 	)
 	(wire
 		(pts
@@ -7385,7 +7285,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 215.9 45.72 0)
+		(at 212.09 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7395,7 +7295,7 @@
 		(dnp no)
 		(uuid "220eda99-e57f-439b-aa50-a45bf6534b15")
 		(property "Reference" "#PWR026"
-			(at 215.9 49.53 0)
+			(at 212.09 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7406,7 +7306,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 215.9 42.164 0)
+			(at 212.09 42.164 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7416,7 +7316,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.9 45.72 0)
+			(at 212.09 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7427,7 +7327,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 45.72 0)
+			(at 212.09 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7438,7 +7338,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 215.9 45.72 0)
+			(at 212.09 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7691,7 +7591,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 208.28 48.26 0)
+		(at 200.66 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7701,7 +7601,7 @@
 		(dnp no)
 		(uuid "2954e36d-d540-4681-9de0-851da0d8941d")
 		(property "Reference" "#FLG03"
-			(at 208.28 46.355 0)
+			(at 200.66 46.355 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7712,7 +7612,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 208.28 44.45 0)
+			(at 200.66 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7722,7 +7622,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 48.26 0)
+			(at 200.66 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7733,7 +7633,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 48.26 0)
+			(at 200.66 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7744,7 +7644,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 208.28 48.26 0)
+			(at 200.66 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7915,119 +7815,6 @@
 			(project "hlink-c3"
 				(path "/14f8fea3-2fc0-4d5b-b8ef-dec5b98d9430"
 					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 170.18 167.64 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2e91fa9e-7618-4ec9-beb7-87cd8f16af21")
-		(property "Reference" "SW2"
-			(at 175.26 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "RST"
-			(at 171.704 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
-			(at 170.18 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XKB-Connection-TS-1187A-B-A-B_C318884.pdf"
-			(at 170.18 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 170.18 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C318884"
-			(at 170.18 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TS-1187A-B-A-B"
-			(at 170.18 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "XKB Connection"
-			(at 170.18 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c7845c30-4750-4408-b3b8-e10720ef1b07")
-		)
-		(pin "2"
-			(uuid "22244fb1-c892-4a6c-91ea-7b6899b285ee")
-		)
-		(instances
-			(project "hlink-c3"
-				(path "/14f8fea3-2fc0-4d5b-b8ef-dec5b98d9430"
-					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -8836,233 +8623,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 220.98 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "67793c54-9749-4f37-9b82-b9baf70e34bc")
-		(property "Reference" "C7"
-			(at 221.615 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF 25V"
-			(at 221.615 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 220.98 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
-			(at 220.98 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 220.98 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C45783"
-			(at 220.98 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL21A226MAQNNNE"
-			(at 220.98 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 220.98 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fa58c7a7-1609-4a3b-950e-4c6f2d65d8eb")
-		)
-		(pin "1"
-			(uuid "223914d1-41b0-49dd-8748-ef0caff07090")
-		)
-		(instances
-			(project "hlink-c3"
-				(path "/14f8fea3-2fc0-4d5b-b8ef-dec5b98d9430"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 147.32 167.64 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "67bc6f5e-b9a7-4fb1-805c-c186134a761a")
-		(property "Reference" "SW1"
-			(at 144.78 166.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BOOT"
-			(at 148.844 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
-			(at 147.32 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XKB-Connection-TS-1187A-B-A-B_C318884.pdf"
-			(at 147.32 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 147.32 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C318884"
-			(at 147.32 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TS-1187A-B-A-B"
-			(at 147.32 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "XKB Connection"
-			(at 147.32 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e878c69f-cff3-4fee-add0-d227590eba8f")
-		)
-		(pin "1"
-			(uuid "7abd000e-0ec5-48c6-9639-53f241c5401a")
-		)
-		(instances
-			(project "hlink-c3"
-				(path "/14f8fea3-2fc0-4d5b-b8ef-dec5b98d9430"
-					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 180.34 137.16 0)
 		(unit 1)
@@ -9161,7 +8721,7 @@
 				)
 			)
 		)
-		(property "Value" "B06B-PASK"
+		(property "Value" "SM06B-PASS-TBT"
 			(at 38.1 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9171,7 +8731,7 @@
 				)
 			)
 		)
-		(property "Footprint" "hlink:CONN-TH_B06B-PASK-1-LF-SN"
+		(property "Footprint" "hlink:CONN-SMD_SM06B-PASS-TBT"
 			(at 38.1 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9182,7 +8742,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-B06B-PASK-LF-SN_C158044.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2004132112_JST-SM06B-PASS-TBT-LF-SN_C489711.pdf"
 			(at 38.1 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9193,7 +8753,7 @@
 				)
 			)
 		)
-		(property "Description" "JST PA 1x6 2.0 mm top-entry header without boss, matches Hitachi CN7 (PA-6P-TOP); pads from EasyEDA B06B-PASK-1 footprint (identical pin layout)"
+		(property "Description" "JST PA 1x6 2.0 mm SMT right-angle (side-entry) header, mates with PAP-06V-S like Hitachi CN7; footprint from EasyEDA SM06B-PASS-TBT (pads 7/8 are the solder tabs)"
 			(at 38.1 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9215,7 +8775,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C158044"
+		(property "LCSC" "C489711"
 			(at 38.1 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9226,7 +8786,7 @@
 				)
 			)
 		)
-		(property "MPN" "B06B-PASK(LF)(SN)"
+		(property "MPN" "SM06B-PASS-TBT(LF)(SN)"
 			(at 38.1 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -10708,7 +10268,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 208.28 58.42 0)
+		(at 212.09 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10718,7 +10278,7 @@
 		(dnp no)
 		(uuid "a50ae22a-d65c-4a59-bc6a-b758a9d0e499")
 		(property "Reference" "#PWR02"
-			(at 208.28 64.77 0)
+			(at 212.09 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10729,7 +10289,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 208.28 62.23 0)
+			(at 212.09 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10739,7 +10299,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 58.42 0)
+			(at 212.09 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10750,7 +10310,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 58.42 0)
+			(at 212.09 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10761,7 +10321,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 208.28 58.42 0)
+			(at 212.09 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11511,6 +11071,111 @@
 			(project "hlink-c3"
 				(path "/14f8fea3-2fc0-4d5b-b8ef-dec5b98d9430"
 					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 147.32 167.64 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bdf17591-e2de-4ae1-86ce-101281eb7279")
+		(property "Reference" "SW1"
+			(at 143.51 166.3699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BTN"
+			(at 143.51 168.9099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS810"
+			(at 142.24 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2108131730_Korean-Hroparts-Elec-K2-1808UN-A4SW-04_C145878.pdf"
+			(at 142.24 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 147.32 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C145878"
+			(at 147.32 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "K2-1808UN-A4SW-04"
+			(at 147.32 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6ba4ccc8-1edd-48bf-9af3-694c22859d76")
+		)
+		(pin "1"
+			(uuid "4511edc8-53ef-4736-b522-6265459d7da0")
+		)
+		(instances
+			(project "hlink-c3"
+				(path "/14f8fea3-2fc0-4d5b-b8ef-dec5b98d9430"
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -12464,83 +12129,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 175.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dffee605-dd60-4656-9473-a42006f42a41")
-		(property "Reference" "#PWR021"
-			(at 170.18 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 170.18 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 170.18 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5b7ec57f-0cc9-4e28-9220-4f1fcf763c81")
-		)
-		(instances
-			(project "hlink-c3"
-				(path "/14f8fea3-2fc0-4d5b-b8ef-dec5b98d9430"
-					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 160.02 172.72 0)
 		(unit 1)
 		(body_style 1)
@@ -12884,7 +12472,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 208.28 52.07 0)
+		(at 212.09 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12894,7 +12482,7 @@
 		(dnp no)
 		(uuid "ec573623-77fa-4c34-b755-64ea10905347")
 		(property "Reference" "C6"
-			(at 208.915 49.53 0)
+			(at 212.725 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12905,7 +12493,7 @@
 			)
 		)
 		(property "Value" "22uF 25V"
-			(at 208.915 54.61 0)
+			(at 212.725 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12916,7 +12504,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 208.28 52.07 0)
+			(at 212.09 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12927,7 +12515,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
-			(at 208.28 52.07 0)
+			(at 212.09 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12938,7 +12526,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 208.28 52.07 0)
+			(at 212.09 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12949,7 +12537,7 @@
 			)
 		)
 		(property "LCSC" "C45783"
-			(at 208.28 52.07 0)
+			(at 212.09 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12960,7 +12548,7 @@
 			)
 		)
 		(property "MPN" "CL21A226MAQNNNE"
-			(at 208.28 52.07 0)
+			(at 212.09 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12971,7 +12559,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 208.28 52.07 0)
+			(at 212.09 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13079,7 +12667,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -13094,7 +12682,7 @@
 				)
 			)
 		)
-		(property "Value" "TYPE-C-31-M-12"
+		(property "Value" "USB-C PCB edge"
 			(at 40.64 135.255 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13104,7 +12692,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "hlink:USB_C_PCB_Edge_USB2_0.8mm"
 			(at 40.64 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -13127,39 +12715,6 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
-			(at 40.64 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C165948"
-			(at 40.64 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TYPE-C-31-M-12"
-			(at 40.64 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Korean Hroparts Elec"
 			(at 40.64 154.94 0)
 			(hide yes)
 			(show_name no)

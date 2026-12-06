@@ -1,0 +1,158 @@
+(footprint "CONN-SMD_SM06B-PASS-TBT"
+	(version 20260206)
+	(generator "copperpour")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "CONN-SMD_SM06B-PASS-TBT [Source: JLCEDA/EasyEDA Official Library (https://easyeda.com / https://lceda.cn/)]")
+	(property "Reference" "REF**"
+		(at 0 -4.825 0)
+		(layer "F.SilkS")
+		(uuid "a6892af6-f051-4e4c-a089-d91fb9ed5638")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CONN-SMD_SM06B-PASS-TBT"
+		(at 0 5.375 0)
+		(layer "F.Fab")
+		(uuid "4117aa8d-4306-4539-880d-0d7d2f05e9d7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5f2fc066-188f-42ec-9226-141843e7a219")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "421814c3-5075-4d55-883c-65f043e51b5c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -8.4 -3.725)
+		(end 8.4 4.275)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "698d4792-f8bc-44e4-8c09-05ef1e62cc77")
+	)
+	(fp_circle
+		(center -4.1 -2.225)
+		(end -3.95 -2.225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "10c409ba-9110-4c2e-be1c-6a2a8c273a74")
+	)
+	(fp_rect
+		(start -8.5 -3.825)
+		(end 8.5 4.375)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ca0b24c5-3a48-43ac-a959-f67c8431ca7e")
+	)
+	(fp_poly
+		(pts
+			(xy -8.25 -2.575) (xy -7.25 -3.575) (xy 8.25 -3.575) (xy 8.25 4.125) (xy -8.25 4.125)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "d7d0ba90-07bd-4cf2-ad6b-a3e23522216a")
+	)
+	(pad "1" smd rect
+		(at -5 -2.225)
+		(size 1 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "486f86b1-d56f-48a2-abd0-85f5e6bf7330")
+	)
+	(pad "2" smd rect
+		(at -3 -2.225)
+		(size 1 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "79667443-ed2d-45bd-8a83-7d243d86923e")
+	)
+	(pad "3" smd rect
+		(at -1 -2.225)
+		(size 1 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "96bdbfa2-e7cc-4ce6-bb9f-80fe7abe10f6")
+	)
+	(pad "4" smd rect
+		(at 1 -2.225)
+		(size 1 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "64612e7d-0368-403c-b1e4-97bcf0b2f744")
+	)
+	(pad "5" smd rect
+		(at 3 -2.225)
+		(size 1 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9b1f7f0a-2f64-432c-95c0-88e52cfc0d76")
+	)
+	(pad "6" smd rect
+		(at 5 -2.225)
+		(size 1 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3a453f8a-ef01-45ce-8404-f8a9631ef151")
+	)
+	(pad "7" smd rect
+		(at 7.35 2.225 180)
+		(size 1.8 3.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c27f86f4-a262-442b-858d-0047480d66f8")
+	)
+	(pad "8" smd rect
+		(at -7.35 2.225 180)
+		(size 1.8 3.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a3c87bd4-aef0-4db8-a8e0-169b56c90779")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/CONN-SMD_SM06B-PASS-TBT-c2c5c278ed7b6f4a.step"
+		(offset
+			(xyz 0 -2.326 0.2249)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
