@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "filename": "hlink-c3_cn7_cable.kicad_pro",
+    "version": 3
+  },
+  "text_variables": {
+    "CABLE_LENGTH": "150"
+  },
+  "erc": {
+    "rule_severities": {
+      "lib_symbol_issues": "ignore"
+    }
+  }
+}
